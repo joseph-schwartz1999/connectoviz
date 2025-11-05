@@ -62,14 +62,12 @@ bugs = "https://github.com/GalKepler/connectoviz/issues"
 changelog = "https://github.com/GalKepler/connectoviz/blob/master/changelog.md"
 homepage = "https://github.com/GalKepler/connectoviz"
 
-[tool.setuptools]
-packages = ["connectoviz"]
-package-dir = {"" = "src"}
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["connectoviz*"]
 
 [tool.setuptools.package-data]
 "*" = ["*.*"]
-
-
 
 
 # Mypy
